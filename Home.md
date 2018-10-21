@@ -5,7 +5,7 @@
 * `kouka.ifPlyText( ply, Текст )`
 * Если указан игрок - сообщение ему, иначе-  сообщение в консоль. Поддержка цветов.<br/><br/>
 * `kouka.IsPlayer( ply )`
-* Возвращает игрока или консоль текст с информацией об игроке, либо текст "Console".<br/><br/>
+* Возвращает текст с информацией об игроке, либо текст "Console".<br/><br/>
 * `kouka.HTTP.Post( url, arr, ply, info )`
 * HTTP POST запрос, возвращает тело<br/><br/>
 * `kouka.HTTP.Fetch( url, ply, info )`
