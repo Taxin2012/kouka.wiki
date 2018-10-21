@@ -7,9 +7,9 @@
 * `kouka.IsPlayer( ply )`
 * Возвращает игрока или консоль текст с информацией об игроке, либо текст "Console".<br/><br/>
 * `kouka.HTTP.Post( url, arr, ply, info )`
-* HTTP POST запрос<br/><br/>
+* HTTP POST запрос, возвращает тело<br/><br/>
 * `kouka.HTTP.Fetch( url, ply, info )`
-* HTTP FETCH запрос<br/><br/>
+* HTTP FETCH запрос, возвращает результат<br/><br/>
 * `kouka.HTTP.PostFunc( url, arr, func, ply, info )`
 * HTTP POST запрос с передачей функции<br/><br/>
 * `kouka.HTTP.FetchFunc( url, func, ply, info )`
