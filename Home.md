@@ -6,14 +6,10 @@
 * Если указан игрок - сообщение ему, иначе - сообщение в консоль. Поддержка цветов.<br/><br/>
 * `kouka.IsPlayer( ply )`
 * Возвращает текст с информацией об игроке, либо текст "Console".<br/><br/>
-* `kouka.HTTP.Post( url, arr, ply, info )`
-* HTTP POST запрос, возвращает тело<br/><br/>
-* `kouka.HTTP.Fetch( url, ply, info )`
-* HTTP FETCH запрос, возвращает результат<br/><br/>
-* `kouka.HTTP.PostFunc( url, arr, func, ply, info )`
-* HTTP POST запрос с передачей функции<br/><br/>
-* `kouka.HTTP.FetchFunc( url, func, ply, info )`
-* HTTP FETCH запрос с передачей функции<br/><br/>
+* `kouka.HTTP.Post( url, arr, ply, info, func )`
+* HTTP POST запрос, если указан игрок - надпись в чат о удаче/неудаче, info - информация о запросе, если указана функция - выполняет ее, иначе - возвращает результат<br/><br/>
+* `kouka.HTTP.Fetch( url, ply, info, func )`
+* HTTP FETCH запрос, если указан игрок - надпись в чат о удаче/неудаче, info - информация о запросе, если указана функция - выполняет ее, иначе - возвращает результат<br/><br/>
 * ``
 * <br/><br/>
 * ``
